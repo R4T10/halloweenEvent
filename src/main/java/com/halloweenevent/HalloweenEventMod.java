@@ -1,6 +1,8 @@
 package com.halloweenevent;
 
 import com.halloweenevent.compat.CarryOnCompat;
+import com.halloweenevent.jumpscare.ImageRegistries;
+import com.halloweenevent.network.JumpscareNet;
 import com.halloweenevent.network.Net;
 import com.halloweenevent.registry.ModItems;
 import com.halloweenevent.registry.ModSounds;
@@ -22,5 +24,8 @@ public class HalloweenEventMod {
         modBus.addListener(ModItems::addToTabs);
         Net.register();
         CarryOnCompat.init();
+
+        ImageRegistries.SOUNDS.register(modBus);
+        JumpscareNet.register();
     }
 }

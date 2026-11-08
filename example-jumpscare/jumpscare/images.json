@@ -1,0 +1,5 @@
+{
+	"images": [
+		{"id": "tesd", "file": "tesd.png", "sounds": ["halloweenevent:lv1_picture1", "halloweenevent:lv2_picture1", "halloweenevent:vine_boom"], "duration": 3000}
+	]
+}

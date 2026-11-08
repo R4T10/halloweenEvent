@@ -1,4 +1,19 @@
 {
+  "lv1_picture1": {
+    "sounds": [
+      "halloweenevent:lv1_picture1"
+    ]
+  },
+  "lv2_picture1": {
+    "sounds": [
+      "halloweenevent:lv2_picture1"
+    ]
+  },
+  "vine_boom": {
+    "sounds": [
+      "halloweenevent:vine_boom"
+    ]
+  },
   "whisper": {
     "subtitle": "subtitles.halloweenevent.whisper",
     "sounds": [
